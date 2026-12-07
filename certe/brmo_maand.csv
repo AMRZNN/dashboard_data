@@ -1526,21 +1526,26 @@
 2026,10,"Drenthe","Zuidoost-Drenthe",12,0,3,1,0,0,0,0,0,0
 2026,10,"Drenthe","Zuidwest-Drenthe",8,0,1,0,0,0,0,0,0,0
 2026,10,"Flevoland","Flevoland",5,0,3,0,0,0,0,0,0,0
-2026,10,"Friesland","Noord-Friesland",25,0,6,1,3,1,0,0,1,0
+2026,10,"Friesland","Noord-Friesland",25,0,6,1,4,1,0,0,1,0
 2026,10,"Friesland","Zuidoost-Friesland",14,0,4,0,1,0,0,0,0,0
-2026,10,"Friesland","Zuidwest-Friesland",14,0,2,0,0,0,0,0,0,0
+2026,10,"Friesland","Zuidwest-Friesland",14,0,3,0,0,0,0,0,0,0
 2026,10,"Groningen","Delfzijl en omgeving",4,0,2,0,0,0,0,0,0,0
-2026,10,"Groningen","Oost-Groningen",16,0,10,1,1,0,0,0,0,0
+2026,10,"Groningen","Oost-Groningen",16,0,9,1,1,0,0,0,0,0
 2026,10,"Groningen","Overig Groningen",22,0,5,1,2,2,0,0,2,0
 2026,10,"Overijssel","Noord-Overijssel",0,0,1,0,0,0,0,0,0,0
-2026,11,"Drenthe","Noord-Drenthe",8,0,5,1,0,1,0,0,1,0
-2026,11,"Drenthe","Zuidoost-Drenthe",6,0,5,0,0,0,0,0,0,0
-2026,11,"Drenthe","Zuidwest-Drenthe",5,0,1,0,0,0,0,0,0,0
-2026,11,"Flevoland","Flevoland",3,0,3,0,0,0,0,0,0,0
-2026,11,"Friesland","Noord-Friesland",18,0,1,3,2,0,0,0,0,0
-2026,11,"Friesland","Zuidoost-Friesland",12,0,2,0,0,0,0,0,0,0
-2026,11,"Friesland","Zuidwest-Friesland",5,0,2,0,0,0,0,0,0,0
-2026,11,"Groningen","Delfzijl en omgeving",3,0,2,0,0,0,0,0,0,0
-2026,11,"Groningen","Oost-Groningen",12,0,10,1,0,0,0,0,0,0
-2026,11,"Groningen","Overig Groningen",18,0,2,1,0,1,1,0,1,0
+2026,11,"Drenthe","Noord-Drenthe",11,0,5,1,0,1,0,0,1,0
+2026,11,"Drenthe","Zuidoost-Drenthe",8,0,7,0,0,0,0,0,0,0
+2026,11,"Drenthe","Zuidwest-Drenthe",6,0,1,0,0,0,0,0,0,0
+2026,11,"Flevoland","Flevoland",4,0,3,0,0,0,0,0,0,0
+2026,11,"Friesland","Noord-Friesland",19,0,3,3,3,0,0,0,0,0
+2026,11,"Friesland","Zuidoost-Friesland",16,1,5,1,0,2,1,0,2,0
+2026,11,"Friesland","Zuidwest-Friesland",10,0,3,0,0,0,0,0,0,0
+2026,11,"Groningen","Delfzijl en omgeving",4,0,3,0,0,1,0,0,1,0
+2026,11,"Groningen","Oost-Groningen",14,0,12,1,0,0,0,0,0,0
+2026,11,"Groningen","Overig Groningen",20,1,3,1,0,1,1,1,1,0
 2026,11,"Overijssel","Noord-Overijssel",1,0,1,0,0,0,0,0,0,0
+2026,12,"Drenthe","Noord-Drenthe",1,0,0,0,0,0,0,0,0,0
+2026,12,"Flevoland","Flevoland",1,0,0,0,0,0,0,0,0,0
+2026,12,"Friesland","Noord-Friesland",1,0,0,0,0,0,0,0,0,0
+2026,12,"Friesland","Zuidoost-Friesland",1,0,0,0,0,0,0,0,0,0
+2026,12,"Friesland","Zuidwest-Friesland",1,0,0,0,0,0,0,0,0,0
